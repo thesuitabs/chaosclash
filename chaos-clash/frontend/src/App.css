@@ -1,0 +1,9 @@
+/* Tailwind v4 entrypoint */
+@import "tailwindcss";
+/* Optional: animations lib if you use it (safe to remove if unused) */
+/* @import "tw-animate-css"; */
+
+/* Simple base styles you can keep or delete */
+:root { color-scheme: light; }
+html, body, #root { height: 100%; }
+body { margin: 0; }

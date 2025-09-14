@@ -1,0 +1,12 @@
+[package]
+name = "chaos_clash"
+edition = "2024.beta"
+license = "MIT"
+authors = ["aOOa - Ancient Order of Absurdity"]
+
+[dependencies]
+Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "framework/testnet" }
+
+[addresses]
+chaos_clash = "0x0"
+
