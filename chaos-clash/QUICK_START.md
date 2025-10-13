@@ -33,6 +33,8 @@ pnpm install
 pnpm run dev
 ```
 
+> 💡 **Just want a quick preview?** The placeholder UI renders without deploying contracts. After running `pnpm install`, you can either keep the Vite dev server running (`pnpm run dev`) or produce a static build (`pnpm run build`) and serve the `dist/` folder with any static file server (for example, `python3 -m http.server 4173 --directory dist`). This is perfect for confirming that the layout loads even before you have Sui credentials configured.
+
 ### 5. Play the Game!
 - Open http://localhost:5173
 - Connect your Sui wallet
